@@ -1,0 +1,23 @@
+
+.row {
+  display: flex;
+}
+
+.cell {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #ccc;
+  font-size: 14px;
+}
+
+.header {
+  background-color: #f1f1f1;
+  font-weight: bold;
+}
+
+.headerGrid {
+  overflow: hidden !important;
+}
+
+ 
